@@ -1,6 +1,6 @@
 # Campus Mart Assistant (HCCDA-AI Final Lab 2)
 
-**Name:** Sadaf Liaquat
+**Name:** Farooq Ahmad 
 
 A customer assistant for the Campus Mart supermarket, built with LangChain.
 
